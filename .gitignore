@@ -1,0 +1,4 @@
+.source/
+papers/
+.venv/
+__pycache__/

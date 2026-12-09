@@ -1,0 +1,236 @@
+{
+  "2014-P1": {
+    "url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2014-P1.pdf",
+    "pages": 20,
+    "bytes": 400269,
+    "sha256": "0368af40821f6f704c2e273c1608588039dcc292741b9348d72be30cdc7f635b"
+  },
+  "2014-P2": {
+    "url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2014-P2.pdf",
+    "pages": 24,
+    "bytes": 228639,
+    "sha256": "4737941ac1a250ce967663e7768ab0e10c10ee9bf208831a2145bfdba100ce74"
+  },
+  "2014-scheme": {
+    "url": "https://examsfirst-papers.pages.dev/lc-maths/2014/HL/p1/marking_scheme_EN.pdf",
+    "pages": 80,
+    "bytes": 527040,
+    "sha256": "e88ad358735f48eed234f0bbddd8187a265d792c4ba47ab328c0532f7d07ad68"
+  },
+  "2015-P1": {
+    "url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2015-P1.pdf",
+    "pages": 16,
+    "bytes": 198656,
+    "sha256": "328c12b10f16618bab448c41329fa8e7187ab9054cb13204e9352f97360e21ec"
+  },
+  "2015-P2": {
+    "url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2015-P2.pdf",
+    "pages": 20,
+    "bytes": 290444,
+    "sha256": "f1b4ca2e64a7867477f6a8f7eba01d189337c116aab0cc78b120552492cfe250"
+  },
+  "2015-scheme": {
+    "url": "https://examsfirst-papers.pages.dev/lc-maths/2015/HL/p1/marking_scheme_EN.pdf",
+    "pages": 68,
+    "bytes": 944037,
+    "sha256": "01da919c931eb4b0872f69fad0e769f421412b0144892871c39b9759ebe0d0d2"
+  },
+  "2016-P1": {
+    "url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2016-P1.pdf",
+    "pages": 24,
+    "bytes": 273647,
+    "sha256": "ba817e630bde1b93536569b974600274337d61379f6e52c4fee2a4b84cdd1b24"
+  },
+  "2016-P2": {
+    "url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2016-P2.pdf",
+    "pages": 20,
+    "bytes": 259049,
+    "sha256": "60c143ed2b2eaae3311340cbdc2e4e52790ff82287aab2fd7dc8c2e62c642775"
+  },
+  "2016-scheme": {
+    "url": "https://examsfirst-papers.pages.dev/lc-maths/2016/HL/pall/marking_scheme_EN.pdf",
+    "pages": 52,
+    "bytes": 1155872,
+    "sha256": "c561278937b118aa0b39c59dc2f147f4d440fff2fe6a5fe741411c070c030f41"
+  },
+  "2017-P1": {
+    "url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2017-P1.pdf",
+    "pages": 20,
+    "bytes": 245359,
+    "sha256": "47c99aa9efecdc588240b765bc473fcaf08e9a35ca746743fd4525293dcffda4"
+  },
+  "2017-P2": {
+    "url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2017-P2.pdf",
+    "pages": 20,
+    "bytes": 253204,
+    "sha256": "4f9387cec9a91eb6700d1a504a22d45c8f2d01bd2c995c56d2ea4f6a4f8b2d63"
+  },
+  "2017-scheme": {
+    "url": "https://examsfirst-papers.pages.dev/lc-maths/2017/HL/pall/marking_scheme_EN.pdf",
+    "pages": 48,
+    "bytes": 1013970,
+    "sha256": "0bb64df5a2421450f158c6421586cd522c112d2dfa2b449bc9fe1f58e1bf175a"
+  },
+  "2018-P1": {
+    "url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2018-P1.pdf",
+    "pages": 20,
+    "bytes": 230064,
+    "sha256": "43d7a0ad113882b491b3729cf47b3084b9efb200921efba9623ee58410b8cbb0"
+  },
+  "2018-P2": {
+    "url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2018-P2.pdf",
+    "pages": 24,
+    "bytes": 268671,
+    "sha256": "e97364da60d959b8ad88acac343fc864dd1d189795b883cbf421b1dbe3f38402"
+  },
+  "2018-scheme": {
+    "url": "https://examsfirst-papers.pages.dev/lc-maths/2018/HL/pall/marking_scheme_EN.pdf",
+    "pages": 44,
+    "bytes": 657153,
+    "sha256": "1354489bd33b201bd6ad9ac559575df63d6a3561747f6ad1b1dd902c1cacf3cc"
+  },
+  "2019-P1": {
+    "url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2019-P1.pdf",
+    "pages": 28,
+    "bytes": 1536650,
+    "sha256": "0957e7caac5f7827a7abcd9a6101ae4b4bb73b9d8a4bb6d5d5662b667767ef33"
+  },
+  "2019-P2": {
+    "url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2019-P2.pdf",
+    "pages": 28,
+    "bytes": 1364669,
+    "sha256": "0d5bce2d1d9586738606e06a17a91ab9b380682d04449836ef17af32db6b0926"
+  },
+  "2019-scheme": {
+    "url": "https://examsfirst-papers.pages.dev/lc-maths/2019/HL/pall/marking_scheme_EN.pdf",
+    "pages": 50,
+    "bytes": 780169,
+    "sha256": "939dabdcff1d17b57e98911cb035dd928e1c997b235d4479029438c61fe34383"
+  },
+  "2020-P1": {
+    "url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2020-P1.pdf",
+    "pages": 28,
+    "bytes": 532576,
+    "sha256": "b37788585cff1a1768470f7572c02b8ff7fc9fd6627d9dc1e345917d21e51044"
+  },
+  "2020-P2": {
+    "url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2020-P2.pdf",
+    "pages": 28,
+    "bytes": 447189,
+    "sha256": "047919572be81c9ce54a4b55078737f238cc2001900f494e66e58a2a4f40d559"
+  },
+  "2020-scheme": {
+    "url": "https://examsfirst-papers.pages.dev/lc-maths/2020/HL/pall/marking_scheme_EN.pdf",
+    "pages": 48,
+    "bytes": 877729,
+    "sha256": "6626b366d885fd127e00d38737223dcda09da805980f8a126b0cf251e6da6365"
+  },
+  "2021-P1": {
+    "url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2021-P1.pdf",
+    "pages": 32,
+    "bytes": 906853,
+    "sha256": "4030898fd4b80093b7f2819982cb294807af3066401363a089e999aaceeacfe2"
+  },
+  "2021-P2": {
+    "url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2021-P2.pdf",
+    "pages": 32,
+    "bytes": 485268,
+    "sha256": "210087cb53e29c4a4045268cf77c9ef42e847be5a32584ad7921122c1cf42a2f"
+  },
+  "2021-scheme": {
+    "url": "https://examsfirst-papers.pages.dev/lc-maths/2021/HL/pall/marking_scheme_EN.pdf",
+    "pages": 60,
+    "bytes": 629452,
+    "sha256": "922339c8452f8bb99b2fc80718df5e397ef7a7742e22c1abdf6945cb98b9d830"
+  },
+  "2022-P1": {
+    "url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2022-P1.pdf",
+    "pages": 32,
+    "bytes": 521313,
+    "sha256": "6c694eb9c742193d168c9ee77037a891341f4ea1f910a66bac7b085b3814f79b"
+  },
+  "2022-P2": {
+    "url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2022-P2.pdf",
+    "pages": 32,
+    "bytes": 597292,
+    "sha256": "d8b5ebf80bd29176f7de08b4a91c8bbfe5de686f03abf29d4dbb341ac24397cf"
+  },
+  "2022-scheme": {
+    "url": "https://examsfirst-papers.pages.dev/lc-maths/2022/HL/pall/marking_scheme_EN.pdf",
+    "pages": 60,
+    "bytes": 590069,
+    "sha256": "e29a0c5bbc7174e05070790de76ff1438f52441bfc3b2325ed28aad4f51d1ce0"
+  },
+  "2023-P1": {
+    "url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2023-P1.pdf",
+    "pages": 32,
+    "bytes": 614371,
+    "sha256": "75f1a23cfe43031c24ed9760f696c547b4181938d1ce4112261f78be0bc89dd1"
+  },
+  "2023-P2": {
+    "url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2023-P2.pdf",
+    "pages": 32,
+    "bytes": 1175230,
+    "sha256": "79bff7dad713a671172057fa0c50bd775644c10af1bf36b4ec055cfc842521cc"
+  },
+  "2023-scheme": {
+    "url": "https://examsfirst-papers.pages.dev/lc-maths/2023/HL/pall/marking_scheme_EN.pdf",
+    "pages": 68,
+    "bytes": 714532,
+    "sha256": "c552c4050776073e91027ecfb5199ad66805464119c425592bfff463a357e130"
+  },
+  "2024-P1": {
+    "url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2024-P1.pdf",
+    "pages": 32,
+    "bytes": 567574,
+    "sha256": "1cadfcaaac9411b98f6d1fad5a591f519a353711a1fec312cb2a3b96c2e86ae6"
+  },
+  "2024-P2": {
+    "url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2024-P2.pdf",
+    "pages": 32,
+    "bytes": 534764,
+    "sha256": "0264d5b1a86c06ce91b71c2789b457897f8ed8b01dc43d9988b0c3fc86031e14"
+  },
+  "2024-scheme": {
+    "url": "https://examsfirst-papers.pages.dev/lc-maths/2024/HL/pall/marking_scheme_EN.pdf",
+    "pages": 56,
+    "bytes": 791008,
+    "sha256": "4f0b93a5830b420ab1773579f411f044d8a068791ae911864a5b01a45b1fdd97"
+  },
+  "2025-P1": {
+    "url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2025-P1.pdf",
+    "pages": 32,
+    "bytes": 594686,
+    "sha256": "e049eba5cd607c975241b228284e6d6c258ef025eaa0b710ae1348481d2dc2f6"
+  },
+  "2025-P2": {
+    "url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2025-P2.pdf",
+    "pages": 32,
+    "bytes": 641494,
+    "sha256": "d850a8fb9a009b43f0443af1ee2bb838eb23a9c37b66d772215b6badf832f1b4"
+  },
+  "2025-scheme": {
+    "url": "https://examsfirst-papers.pages.dev/lc-maths/2025/HL/pall/marking_scheme_EN.pdf",
+    "pages": 76,
+    "bytes": 759287,
+    "sha256": "c929568eaab7745c3601b9c694059a019b3c80319f398604f6960e9b7ef8fae2"
+  },
+  "2026-P1": {
+    "url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2026-P1.pdf",
+    "pages": 32,
+    "bytes": 594422,
+    "sha256": "02988125c4daf498f8a0b90f5b51c53df2b7ce1b89a64c64f84028435c668820"
+  },
+  "2026-P2": {
+    "url": "https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2026-P2.pdf",
+    "pages": 32,
+    "bytes": 542917,
+    "sha256": "15dc629eb04c0b751e218b5dfa8324eab688fc75ae4d804cc414dfb241b90dba"
+  },
+  "2026-scheme": {
+    "url": "https://examsfirst-papers.pages.dev/lc-maths/2026/HL/pall/marking_scheme_EN.pdf",
+    "pages": 80,
+    "bytes": 839628,
+    "sha256": "4855c3b6f5672316c570a084bb835955e8fea2dbbb492a18e7520b882e0fa701"
+  }
+}
