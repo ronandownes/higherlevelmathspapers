@@ -10,21 +10,21 @@ Find a method, then follow the paper and question to its original page or worked
 | 2026 | 1 | [Q6](guides/2026.md#paper-1) | Prove a factorial inequality by induction and construct a signed geometric progression |
 | 2026 | 1 | [Q9](guides/2026.md#paper-1) | Sum ascending and descending arithmetic runs and solve an integer pattern equation |
 | 2025 | 1 | [Q1](guides/2025.md#paper-1) | Solve an inequality, expand radical products and factor a cubic using a given divisor |
-| 2025 | 1 | [Q5](guides/2025.md#paper-1) | Complete the square and impose tangency through a zero discriminant |
+| 2025 | 1 | [Q5](guides/2025.md#paper-1) | Complete the square, simplify logarithms and use a y-intercept to determine a parameter |
 | 2025 | 1 | [Q6](guides/2025.md#paper-1) | Extract binomial coefficients and impose uniqueness of a solution |
 | 2025 | 1 | [Q7](guides/2025.md#paper-1) | Model spiral-web lengths and sum the first k laps |
 | 2025 | 1 | [Q10](guides/2025.md#paper-1) | Count lattice points in a growing pattern and derive the general term |
 | 2024 | 1 | [Q1](guides/2024.md#paper-1) | Check a squared radical equation and eliminate variables in a linear system |
 | 2024 | 1 | [Q5](guides/2024.md#paper-1) | Impose arithmetic and geometric term relationships and track a recurrence |
 | 2023 | 1 | [Q1](guides/2023.md#paper-1) | Split a modulus equation, isolate a parameter and match polynomial factors |
-| 2023 | 1 | [Q10](guides/2023.md#paper-1) | Count pieces and sum lengths or areas in a recursive triangular pattern |
+| 2023 | 1 | [Q10](guides/2023.md#paper-1) | Sum the areas of rectangles covering a triangle and solve a rational inequality |
 | 2022 | 1 | [Q1](guides/2022.md#paper-1) | Use a zero discriminant, positivity of a square and a polynomial remainder |
 | 2022 | 1 | [Q4](guides/2022.md#paper-1) | Iterate a power recurrence and impose an arithmetic-progression constraint |
 | 2022 | 1 | [Q9](guides/2022.md#paper-1) | Sum doses remaining after repeated proportional decay using a geometric series |
 | 2021 | 1 | [Q2](guides/2021.md#paper-1) | Resolve both absolute-value branches and factor a cubic from a known root |
 | 2021 | 1 | [Q4](guides/2021.md#paper-1) | Prove divisibility by induction and test membership of an arithmetic sequence |
 | 2021 | 1 | [Q7](guides/2021.md#paper-1) | Sum decreasing pendulum arcs and recover a radius from total angular travel |
-| 2021 | 1 | [Q10](guides/2021.md#paper-1) | Track inflows and outflows through daily changes and accumulated water volume |
+| 2021 | 1 | [Q10](guides/2021.md#paper-1) | Find the maximum volume of water in a tank and model tree growth by recurrence |
 | 2020 | 1 | [Q1](guides/2020.md#paper-1) | Use the factor theorem and discriminant and solve an absolute-value inequality |
 | 2020 | 1 | [Q7](guides/2020.md#paper-1) | Derive sums of triangular numbers and relate them to sums of squares |
 | 2019 | 1 | [Q1](guides/2019.md#paper-1) | Compare polynomial coefficients and solve the resulting equations |
@@ -207,7 +207,7 @@ Find a method, then follow the paper and question to its original page or worked
 | 2024 | 1 | [Q7](guides/2024.md#paper-1) | Apply tax bands and percentage changes to wages and prices |
 | 2023 | 1 | [Q3](guides/2023.md#paper-1) | Prove irrationality by contradiction and combine logarithms with different bases |
 | 2023 | 1 | [Q4](guides/2023.md#paper-1) | Recover a complex coefficient and interpret multiplication by i as a rotation |
-| 2023 | 1 | [Q8](guides/2023.md#paper-1) | Apply compound interest, regular payments and percentage depreciation |
+| 2023 | 1 | [Q8](guides/2023.md#paper-1) | Apply compound interest, present value and expected ticket revenue |
 | 2023 | 1 | [Q9](guides/2023.md#paper-1) | Count factors via prime exponents and exploit an invariant area |
 | 2022 | 1 | [Q3](guides/2022.md#paper-1) | Multiply by i as a rotation and apply de Moivre’s theorem |
 | 2021 | 1 | [Q1](guides/2021.md#paper-1) | Compute complex square roots and all cube roots using arguments and moduli |
@@ -215,7 +215,7 @@ Find a method, then follow the paper and question to its original page or worked
 | 2020 | 1 | [Q2](guides/2020.md#paper-1) | Solve complex simultaneous equations and iterate a complex sequence |
 | 2020 | 1 | [Q5](guides/2020.md#paper-1) | Calculate mortgage instalments and the balance outstanding after repayments |
 | 2019 | 1 | [Q5](guides/2019.md#paper-1) | Use conjugate roots, polar form and the two square roots of a complex number |
-| 2019 | 1 | [Q6](guides/2019.md#paper-1) | Simplify surds and prove the irrationality of the square root of two by contradiction |
+| 2019 | 1 | [Q6](guides/2019.md#paper-1) | Simplify surds, compare mean and median and prove the irrationality of the square root of two |
 | 2018 | 1 | [Q4](guides/2018.md#paper-1) | Prove de Moivre’s theorem by induction and apply it to a complex power |
 | 2017 | 1 | [Q2](guides/2017.md#paper-1) | Multiply complex numbers in polar form and use de Moivre’s theorem |
 | 2017 | 1 | [Q8](guides/2017.md#paper-1) | Value a sequence of repayments and compare credit-card repayment plans |
@@ -236,18 +236,18 @@ Find a method, then follow the paper and question to its original page or worked
 | 2025 | 2 | [Q3](guides/2025.md#paper-2) | Read overlapping Venn regions and calculate a conditional probability |
 | 2025 | 2 | [Q4](guides/2025.md#paper-2) | Recover missing observations from a median, a quartile and a weighted mean |
 | 2025 | 2 | [Q9](guides/2025.md#paper-2) | Condition on diagnostic-test outcomes and count large selections |
-| 2025 | 2 | [Q10](guides/2025.md#paper-2) | Standardise scores, interpret percentiles and test a claim about a mean |
+| 2025 | 2 | [Q10](guides/2025.md#paper-2) | Use normal scores, test a claim about a mean and design a stratified sample |
 | 2024 | 2 | [Q1](guides/2024.md#paper-2) | Summarise swimming distances and calculate a sample correlation coefficient |
 | 2024 | 2 | [Q2](guides/2024.md#paper-2) | Calculate expected winnings and test whether two events are independent |
 | 2024 | 2 | [Q7](guides/2024.md#paper-2) | Standardise hotel guests’ ages and use a confidence interval to test a claim |
-| 2023 | 2 | [Q1](guides/2023.md#paper-2) | Compute expected spinner winnings and combine independent plays |
-| 2023 | 2 | [Q5](guides/2023.md#paper-2) | Model repeated colour selections and count the interior cubes of a cuboid |
+| 2023 | 2 | [Q1](guides/2023.md#paper-2) | Find the probability of a sequence of spins and of a third success on the eighth spin |
+| 2023 | 2 | [Q5](guides/2023.md#paper-2) | Interpret means, standard deviations and correlation for coloured cubes and count interior cubes |
 | 2023 | 2 | [Q8](guides/2023.md#paper-2) | Interpret game-score data and use inclusion–exclusion for losses on two days |
 | 2022 | 2 | [Q1](guides/2022.md#paper-2) | Find probabilities from enrolment totals and revise counts under a new condition |
 | 2022 | 2 | [Q5](guides/2022.md#paper-2) | Form a confidence interval for a proportion and test a population claim |
 | 2022 | 2 | [Q8](guides/2022.md#paper-2) | Compare paired fuel-consumption data and use the product test for independence |
 | 2022 | 2 | [Q10](guides/2022.md#paper-2) | Use normal finishing times to find probabilities and cut-offs |
-| 2021 | 2 | [Q1](guides/2021.md#paper-2) | Count binomial team compositions with a separate condition on the goalkeeper |
+| 2021 | 2 | [Q1](guides/2021.md#paper-2) | Use binomial probabilities for footballers and adjust for a left-footed goalkeeper |
 | 2021 | 2 | [Q8](guides/2021.md#paper-2) | Standardise exam results and count selections subject to room-use restrictions |
 | 2021 | 2 | [Q10](guides/2021.md#paper-2) | Use a binomial model for blood-type counts and sampling probabilities |
 | 2020 | 2 | [Q5](guides/2020.md#paper-2) | Compute conditional probabilities and judge whether a game is fair |

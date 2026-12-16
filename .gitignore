@@ -2,3 +2,5 @@
 papers/
 .venv/
 __pycache__/
+worked/
+publish/

@@ -7,7 +7,7 @@
 7|317|2b(ii)|-||Reject H₀ at the 5% level.
 7|388|2b(ii)|-||44 lies outside the 95% confidence interval (44.7, 46.1).
 7|539|2c|5A|Interpret the two p-values|Both p-values are below 0.05, so both tests reject their respective null hypotheses. The test with p = 0.0002 gives stronger evidence against its null hypothesis than the test with p = 0.046.
-8|450|3a|10C||The mirror line bisects each dashed connector at right angles.
+8|444|3a|10C||The mirror line bisects each dashed connector at right angles.
 8|550|3b|10D|Write both cone dimensions in terms of h|(1/3)π(h/4)²h = 36 000π ⇒ h³/48 = 36 000.~h³ = 1 728 000 ⇒ h = 120 cm.
 9|205|3c|10D|Use the space diagonal as the diameter|d² = 24² + 36² + 60² = 5 472 ⇒ d = 12√38 cm.~r = d/2 = 6√38 cm.~V = (4/3)π(6√38)³ = 10 944√38 π cm³.
 10|270|4a|10C|Test the product of the slopes|The slopes are 3/2 and −3/2. Their product is −9/4.~Perpendicular non-vertical lines have slope product −1. These lines are not perpendicular.

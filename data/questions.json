@@ -2306,7 +2306,7 @@
     {
       "number": 6,
       "strand": "Number",
-      "skill": "Simplify surds and prove the irrationality of the square root of two by contradiction",
+      "skill": "Simplify surds, compare mean and median and prove the irrationality of the square root of two",
       "exam": [
         14,
         55.6
@@ -3154,7 +3154,7 @@
     {
       "number": 10,
       "strand": "Algebra",
-      "skill": "Track inflows and outflows through daily changes and accumulated water volume",
+      "skill": "Find the maximum volume of water in a tank and model tree growth by recurrence",
       "exam": [
         26,
         59.1
@@ -3177,7 +3177,7 @@
     {
       "number": 1,
       "strand": "Statistics and probability",
-      "skill": "Count binomial team compositions with a separate condition on the goalkeeper",
+      "skill": "Use binomial probabilities for footballers and adjust for a left-footed goalkeeper",
       "exam": [
         4,
         117.8
@@ -3960,7 +3960,7 @@
     {
       "number": 8,
       "strand": "Number",
-      "skill": "Apply compound interest, regular payments and percentage depreciation",
+      "skill": "Apply compound interest, present value and expected ticket revenue",
       "exam": [
         19,
         59.1
@@ -4002,7 +4002,7 @@
     {
       "number": 10,
       "strand": "Algebra",
-      "skill": "Count pieces and sum lengths or areas in a recursive triangular pattern",
+      "skill": "Sum the areas of rectangles covering a triangle and solve a rational inequality",
       "exam": [
         26,
         59.1
@@ -4025,7 +4025,7 @@
     {
       "number": 1,
       "strand": "Statistics and probability",
-      "skill": "Compute expected spinner winnings and combine independent plays",
+      "skill": "Find the probability of a sequence of spins and of a third success on the eighth spin",
       "exam": [
         4,
         122.5
@@ -4109,7 +4109,7 @@
     {
       "number": 5,
       "strand": "Statistics and probability",
-      "skill": "Model repeated colour selections and count the interior cubes of a cuboid",
+      "skill": "Interpret means, standard deviations and correlation for coloured cubes and count interior cubes",
       "exam": [
         12,
         59.1
@@ -4745,7 +4745,7 @@
     {
       "number": 5,
       "strand": "Algebra",
-      "skill": "Complete the square and impose tangency through a zero discriminant",
+      "skill": "Complete the square, simplify logarithms and use a y-intercept to determine a parameter",
       "exam": [
         12,
         55.6
@@ -5062,7 +5062,7 @@
     {
       "number": 10,
       "strand": "Statistics and probability",
-      "skill": "Standardise scores, interpret percentiles and test a claim about a mean",
+      "skill": "Use normal scores, test a claim about a mean and design a stratified sample",
       "exam": [
         27,
         55.6
