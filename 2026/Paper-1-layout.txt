@@ -1,5 +1,5 @@
-4|232|1a|5C|Isolate the square root|√(a + 7) = 4 ⇒ a + 7 = 16 ⇒ a = 9.~Check: 1 + √16 = 5.
-4|526|1b|10D|Collect reciprocals|2/p = 3/s − 1/n = (3n − s)/(ns).~Cross-multiply: p(3n − s) = 2ns.~Therefore p = 2ns/(3n − s). Positivity requires 3n > s.
+4|237|1a|5C|Isolate the square root|Subtract 1 from both sides. $\sqrt{a+7}=4$~Square both sides. $(\sqrt{a+7})^2=4^2$~Simplify. $a+7=16$~Subtract 7 from both sides. $a=9$~Check in the original equation. $1+\sqrt{9+7}=1+\sqrt{16}=5$~$\sqrt{16}=4$ because the square root symbol gives the non-negative root.
+4|525|1b|10D|Clear the denominators|Multiply both sides by $nps$. $ps+2ns=3np$~Collect the terms in $p$. $3np-ps=2ns$~Factor out $p$. $p(3n-s)=2ns$~Divide both sides by $3n-s$. $\frac{p(3n-s)}{3n-s}=\frac{2ns}{3n-s}$~Since $p$, $n$ and $s$ are positive, $3n>s$.~$p=\frac{2ns}{3n-s}$
 5|154|1c|15D|Factor the cubic|Divide the cubic by 2x² + 4x − 6. The quotient is 4x − 5.~The quadratic factor is 2(x² + 2x − 3) = 2(x + 3)(x − 1).~So 2(4x − 5)(x + 3)(x − 1) = 0.~The three roots are x = −3, 1, 5/4.
 6|175|2a|10C|Recognise a geometric series|4.363636… = 4 + 0.36 + 0.0036 + 0.000036 + …~The first fractional term is 0.36. The common ratio is 0.01.~Its sum is 0.36/(1 − 0.01) = 36/99 = 4/11.~Add the integer part: 4 + 4/11 = 48/11.
 7|133|2b(i)|5C|Convert the effective rate|(1 + i)¹² = 1.084 ⇒ i = 1.084^(1/12) − 1.~The monthly percentage is 0.6744…%, or 0.67%.

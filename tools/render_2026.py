@@ -5,6 +5,9 @@ import math
 import re
 from pathlib import Path
 
+from matplotlib.font_manager import FontProperties
+from matplotlib.mathtext import MathTextParser
+from reportlab.lib.units import mm
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen.canvas import Canvas
@@ -56,6 +59,101 @@ def write(x, y, t, z=11, font="Regular", col=blue):
     c.setFont(font, z)
     c.setFillColorRGB(*col)
     c.drawString(x, H - y, t)
+
+
+# Coordinates are in points from the top of the original A4 page. On a
+# diagram or a short grid, start the scale beside the work it applies to.
+MARK_X = 562
+MARK_PITCH = 10 * mm
+# (paper, marking group) -> (first baseline, last baseline)
+MARK_RANGES = {
+    (1, "2b(i)"): (124, 216),
+    (1, "5a"): (126, 238),
+    (1, "8b"): (513, 643),
+    (1, "9d"): (408, 512),
+    (1, "10a(i–ii)"): (518, 630),
+    (2, "1a"): (545, 685),
+    (2, "3a"): (232, 344),
+    (2, "4a"): (220, 332),
+    (2, "5a"): (151, 255),
+    (2, "6b"): (625, 717),
+    (2, "7a(i)"): (453, 557),
+    (2, "7a(ii)"): (631, 727),
+    (2, "7c(ii)"): (154, 238),
+    (2, "8a"): (585, 697),
+    (2, "8b(i–iii)"): (220, 324),
+    (2, "9a"): (461, 601),
+    (2, "10c(ii)"): (671, 721),
+}
+
+
+def mark_label(y, label, size):
+    c.setFillColorRGB(*green)
+    c.setFont("Bold", size)
+    c.drawCentredString(MARK_X, H - y, str(label))
+
+
+def draw_marks(paper, page, entries):
+    mark_label(27, "Marks", 8.5)
+    previous = 27
+    for y, part, code, *_ in entries:
+        if code == "-":  # another step within the preceding marking group
+            continue
+        scores = scales[code]
+        top, bottom = MARK_RANGES.get((paper, part), (y, y + len(scores) * MARK_PITCH))
+        # On the step-by-step page, stagger the choices between equation rows.
+        offset = MARK_PITCH / 2 if (paper, page) == (1, 4) else 0
+        pitch = (bottom - top) / len(scores)
+        bottom += offset
+        if pitch < 8 * mm or top - previous < 12 * mm or bottom > H - 68:
+            raise ValueError(f"Check margin spacing on Paper {paper}, page {page}, {part}")
+        mark_label(top, code, 10)
+        for i, score in enumerate(scores, 1):
+            mark_label(top + offset + pitch * i, score, 10)
+        previous = bottom
+
+
+math_parser = MathTextParser("path")
+
+
+def typeset(x, y, content, size, align_equals=False):
+    """Draw vector maths, preserving the bars on roots and fractions."""
+    parsed = math_parser.parse(
+        content, prop=FontProperties(size=size, math_fontfamily="stix")
+    )
+    if align_equals:
+        x -= next(dx for _, _, char, dx, _ in parsed.glyphs if char == ord("="))
+    if x + parsed.width > 529:
+        raise ValueError(f"Working exceeds grid: {content}")
+    c.setFillColorRGB(*blue)
+    for font, z, char, dx, dy in parsed.glyphs:
+        name = Path(font.fname).stem
+        if name not in pdfmetrics.getRegisteredFontNames():
+            pdfmetrics.registerFont(TTFont(name, font.fname))
+        c.setFont(name, float(z))
+        c.drawString(float(x + dx), float(H - y + dy), chr(char))
+    for dx, dy, width, height in parsed.rects:
+        c.rect(
+            float(x + dx), float(H - y + dy), float(width), float(height),
+            stroke=0, fill=1,
+        )
+
+
+def worked_steps(x, y, skill, lines, answer_line=None):
+    """The layout and GitHub teaching notes use the same inline maths."""
+    write(x, y, skill, 11.5, "Bold")
+    for row in lines:
+        step = re.fullmatch(r"(.+\.) (\$[^$]*=[^$]*\$)", row)
+        if step:
+            y += 10 * mm
+            typeset(x, y, step[1], 11.25)
+            typeset(374, y, step[2], 15, align_equals=True)
+        elif answer_line and row.startswith("$p="):
+            # The exam already prints "p =" and an answer line.
+            typeset(*answer_line, "$" + row.removeprefix("$p="), 17)
+        else:
+            y += 5 * mm
+            typeset(x, y, row, 10.6)
 
 
 def dot(x, y, r=2, fill=True):
@@ -222,15 +320,10 @@ for k in (1, 2):
                     ]
                 )
             write(84, 26, f"Q{q}  ·  {meta['strand']}", 8.5, "Bold", grey)
-            write(539, 27, "Marks", 8, "Bold", green)
+            draw_marks(k, n, rows[n])
             for j, l in enumerate(wrap(meta["skill"], 445, "Regular", 8.2)):
                 write(84, 39 + j * 10, l, 8.2, "Regular", grey)
             for y, ident, sc, skill, lines in rows[n]:
-                if sc != "-":
-                    vals = scales[sc]
-                    write(541, y, sc, 8.3, "Bold", green)
-                    for idx, v in enumerate(vals):
-                        write(547, y + 12 + 11 * idx, str(v), 8.6, "Bold", green)
                 x = 96
                 width = 424
                 size = 11.15
@@ -246,14 +339,18 @@ for k in (1, 2):
                     size = 9.8
                 if (k, n) == (2, 24):
                     size = 10
-                if skill:
-                    write(x, y, skill, 10.6, "Bold")
-                    y += 18
-                for sent in lines:
-                    for sub in wrap(sent, width, "Regular", size):
-                        write(x, y, sub, size)
-                        y += size * 1.38
-                    y += 2
+                if any("$" in sent for sent in lines):
+                    blank = (182, 680) if (k, ident) == (1, "1b") else None
+                    worked_steps(99, y, skill, lines, blank)
+                else:
+                    if skill:
+                        write(x, y, skill, 10.6, "Bold")
+                        y += 18
+                    for sent in lines:
+                        for sub in wrap(sent, width, "Regular", size):
+                            write(x, y, sub, size)
+                            y += size * 1.38
+                        y += 2
                 md.append(f"**{ident}" + (" · " + skill if skill else "") + "**")
                 md += ["", *["- " + v for v in lines], ""]
                 if sc != "-":

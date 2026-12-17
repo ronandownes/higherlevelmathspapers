@@ -8,16 +8,23 @@ Worked solutions. Mark bands are listed from zero to full credit. Where several 
 
 **1a · Isolate the square root**
 
-- √(a + 7) = 4 ⇒ a + 7 = 16 ⇒ a = 9.
-- Check: 1 + √16 = 5.
+- Subtract 1 from both sides. $\sqrt{a+7}=4$
+- Square both sides. $(\sqrt{a+7})^2=4^2$
+- Simplify. $a+7=16$
+- Subtract 7 from both sides. $a=9$
+- Check in the original equation. $1+\sqrt{9+7}=1+\sqrt{16}=5$
+- $\sqrt{16}=4$ because the square root symbol gives the non-negative root.
 
 Marks 5C · 0, 2, 3, 5.
 
-**1b · Collect reciprocals**
+**1b · Clear the denominators**
 
-- 2/p = 3/s − 1/n = (3n − s)/(ns).
-- Cross-multiply: p(3n − s) = 2ns.
-- Therefore p = 2ns/(3n − s). Positivity requires 3n > s.
+- Multiply both sides by $nps$. $ps+2ns=3np$
+- Collect the terms in $p$. $3np-ps=2ns$
+- Factor out $p$. $p(3n-s)=2ns$
+- Divide both sides by $3n-s$. $\frac{p(3n-s)}{3n-s}=\frac{2ns}{3n-s}$
+- Since $p$, $n$ and $s$ are positive, $3n>s$.
+- $p=\frac{2ns}{3n-s}$
 
 Marks 10D · 0, 2, 5, 8, 10.
 

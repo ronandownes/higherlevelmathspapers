@@ -56,7 +56,7 @@ On Linux or macOS with Python 3.11 or later and the dependency in `requirements.
 
 ## Editing the 2026 grading and working
 
-The numbered layout files in `2026/` record the original page, vertical position, part, marking scale, teaching cue and working. The grade lists and drawn solutions are in `tools/render_2026.py`. To regenerate the printable layers and text editions, install ReportLab and run `python tools/render_2026.py --font-dir PATH_TO_DEJAVU_FONTS`. Then build that year again.
+The numbered layout files in `2026/` record the original page, vertical position, part, marking scale, teaching cue and working. The green codes and scores share a centre line with 10 mm between scores on the standard grid. For diagrams and shorter spaces, `MARK_RANGES` in `tools/render_2026.py` sets the first and last baselines. Leave at least 8 mm between choices so a pen circle fits. The first two parts of Paper 1 use inline maths in the layout file for both the PDF and the teaching notes. To regenerate the printable layers and text editions, install the packages in `requirements-publish.txt` and run `python tools/render_2026.py --font-dir PATH_TO_DEJAVU_FONTS`. Then build that year again.
 
 ## How the earlier expositions read
 
